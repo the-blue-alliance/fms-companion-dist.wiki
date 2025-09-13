@@ -13,7 +13,7 @@
 
 **Before the Event**
  1. Download and extract the latest release source code from the [releases page](https://github.com/the-blue-alliance/fms-companion-dist/releases) (under the "Assets" drop down)
- 2. Download the `tba-offseason-companion-image-linux-amd64.tar` release artifact, as well. (If you have an Apple Silicone Mac, download  `tba-offseason-companion-image-linux-arm64.tar` instead)
+ 2. Download the `tba-offseason-companion-image-linux-amd64.tar` release artifact, as well. (If you have an Apple Silicon Mac, download  `tba-offseason-companion-image-linux-arm64.tar` instead)
  3. Optionally, download the `tba-offseason-companion-wiki.zip` release artifact, if you would like to bring a local copy of the documentation
  3. Copy these files onto a flash drive and bring it with you to the event
 
