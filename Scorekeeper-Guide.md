@@ -21,3 +21,5 @@ If the playoffs are using a standard supported FMS format, then data sync will c
 ### Non-Standard Format
 
 If your event is using a non-standard playoff format (using "Test Match" in FMS), then you will need to manually post each match individually. After a match score is committed, a new row in the table will appear. You will need to manually assign it a TBA Match ID, and then click the "Post" button.
+
+Refer to the [match numbering guide](https://github.com/the-blue-alliance/fms-companion-dist/wiki/Match-Numbering-Reference) for how to assign match codes depending on your event's playoff type.
