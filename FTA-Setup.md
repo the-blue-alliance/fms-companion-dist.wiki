@@ -28,7 +28,7 @@
 
 The web UI will be available on the Toughbook at http://localhost:6001
 
-*Protip: You can get the IP Address of the Toughbook by running `ipconfig` in PowerShell. Then, you can navigate to `http:///${TOUGHBOOK_IP}:6001` from the field server, if you'd like the Scorekeeper to operate the Companion*
+*Protip: You can get the IP Address of the Toughbook by running `ipconfig` in PowerShell. Then, you can navigate to `http://${TOUGHBOOK_IP}:6001` from the field server, if you'd like the Scorekeeper to operate the Companion*
 
 ## Authentication
 
