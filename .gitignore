@@ -1,0 +1,4 @@
+# Ignore PDF exports
+wiki-export.pdf
+*.pdf
+output.zip
