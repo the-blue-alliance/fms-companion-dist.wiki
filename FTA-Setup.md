@@ -2,7 +2,12 @@
 
 ## Container Installation
 
-### With Internet
+### With Internet (Automatic)
+
+ 1. Download and extract the latest release source code from the [releases page](https://github.com/the-blue-alliance/fms-companion-dist/releases) (under the "Assets" drop down)
+ 2. Navigate to the extracted directory in Windows Explorer and run "start-docker.bat"
+
+### With Internet (Manual)
 
  1. Download and extract the latest release source code from the [releases page](https://github.com/the-blue-alliance/fms-companion-dist/releases) (under the "Assets" drop down)
  2. Open the Docker Desktop application to initialize Docker
