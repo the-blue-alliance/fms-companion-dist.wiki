@@ -32,6 +32,15 @@ The web UI will be available on the Toughbook at http://localhost:6001
 
 ## Authentication
 
-On the main page, you will need to enter:
+### Before the Event
+
+You will need:
+ - TBA Trusted API Keys for your event, which [you can request here](https://www.thebluealliance.com/request/apiwrite)
+ - If your event is using FMS Cloud Sync, your FTA will have received the notepad token along with the event PIN.
+
+### At the Event
+
+On the main page of the companion, you will need to enter:
  - your TBA Trusted API Key & Secret
- - your FTA API Username & Secret (these are the same credentials used for the FTA Notepad App)
+ - the event code used in FMS and the notepad token. If you created the event DB on FMS, then you can use `FTANOAPISYNC` as the token.
+
