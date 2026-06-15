@@ -5,7 +5,7 @@
 
 If internet is available at your event, the companion can automatically fetch the API key for your event. If running on the FTA Toughbook, it's recommended to log in with a device account, which you can temporarily grant Lead Queuer permissions.
 
-If internet is not available, or you would like to configure the API beforehand, you can navigate to this URL (replacing `${EVENT_KEY}` with your event's key, like `2026mawor1`): `https://frc.nexus/en/event/${EVENT_KEY}/auto-queue?fms=true` and log in with an Admin / Lead Queuer account. Save the event key and API key and bring it with you to the event.
+If internet is not available, or you would like to configure the API beforehand, you can navigate to this URL (replacing `${EVENT_KEY}` with your event's key, like `2026mawor1`): `https://frc.nexus/en/event/${EVENT_KEY}/auto-queue` and log in with an Admin / Lead Queuer account. Save the event key and API key and bring it with you to the event.
 
 ### AutoQueue
 
