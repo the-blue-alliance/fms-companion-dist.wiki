@@ -17,7 +17,7 @@ _if you will not have internet access at your event, you'll need to download the
 
 ## At The Event: Container Setup
 
-_Depending on your internet availability, choose the corresponding instructions below_
+_Depending on your internet availability, choose the corresponding instructions below. If you are running the Companion on a non-Windows machine, or prefer to set up the containers manually, there are more detailed steps at the bottom of this page._
 
 ### With Internet (Automatic)
 
