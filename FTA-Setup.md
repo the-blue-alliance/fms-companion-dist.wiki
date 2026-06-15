@@ -8,6 +8,8 @@ You will need to bring with you:
 
 ### Before The Event: Offline Setup
 
+_if you will not have internet access at your event, you'll need to download the container images beforehand and bring them with you_
+
  1. Download and extract the latest release source code from the [releases page](https://github.com/the-blue-alliance/fms-companion-dist/releases) (under the "Assets" drop down)
  2. Download the `tba-offseason-companion-image-linux-amd64.tar` release artifact, as well. (If you have an Apple Silicon Mac, download  `tba-offseason-companion-image-linux-arm64.tar` instead)
  3. Optionally, download the `tba-offseason-companion-wiki.zip` release artifact, if you would like to bring a local copy of the documentation
