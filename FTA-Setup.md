@@ -30,7 +30,7 @@ _Depending on your internet availability, choose the corresponding instructions 
 2. Ensure you have extracted the latest release source code from this repository
 3. Navigate to the extracted directory in Windows Explorer and run `offline-install.bat`. You will need to select the location of the downloaded container archive.
 
-## Setup
+## Companion Application Setup
 
 The web UI will be available on the Toughbook at http://localhost:6001
 
