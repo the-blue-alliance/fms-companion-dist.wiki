@@ -1,6 +1,23 @@
 # FTA Setup
 
-## Container Installation
+## Before The Event
+
+You will need to bring with you:
+ - TBA Trusted API Keys for your event, which [you can request here](https://www.thebluealliance.com/request/apiwrite)
+ - If your event is using FMS Cloud Sync, your FTA will have received the notepad token along with the event PIN. If you don't have a notepad token, reach out to FRC Support
+ - If your event is using Nexus AutoQueue, you'll need a Nexus API key. These can be generated automatically from the companion (if internet is available), otherwise beforehand
+ - If your event will not have Internet access, follow the "Offline Setup" steps below, and bring the files with you on a USB drive
+
+### Before The Event: Offline Setup
+
+ 1. Download and extract the latest release source code from the [releases page](https://github.com/the-blue-alliance/fms-companion-dist/releases) (under the "Assets" drop down)
+ 2. Download the `tba-offseason-companion-image-linux-amd64.tar` release artifact, as well. (If you have an Apple Silicon Mac, download  `tba-offseason-companion-image-linux-arm64.tar` instead)
+ 3. Optionally, download the `tba-offseason-companion-wiki.zip` release artifact, if you would like to bring a local copy of the documentation
+ 3. Copy these files onto a flash drive and bring it with you to the event
+
+## At The Event: Container Setup
+
+_Depending on your internet availability, choose the corresponding instructions below_
 
 ### With Internet (Automatic)
 
@@ -16,16 +33,9 @@
 
 ### Without Internet
 
-**Before the Event**
- 1. Download and extract the latest release source code from the [releases page](https://github.com/the-blue-alliance/fms-companion-dist/releases) (under the "Assets" drop down)
- 2. Download the `tba-offseason-companion-image-linux-amd64.tar` release artifact, as well. (If you have an Apple Silicon Mac, download  `tba-offseason-companion-image-linux-arm64.tar` instead)
- 3. Optionally, download the `tba-offseason-companion-wiki.zip` release artifact, if you would like to bring a local copy of the documentation
- 3. Copy these files onto a flash drive and bring it with you to the event
-
-**At the Event**
- 1. Copy the files from above onto the Toughbook
+ 1. Copy the files you downloaded before the event from your USB drive onto the FTA Toughbook
  2. Open the Docker Desktop application to initialize Docker
- 3. Open a Powershell terminal and navigate to the new files
+ 3. Open a Powershell terminal and navigate to the location where you copied the files
  4. Run `docker load --input .\tba-offseason-companion-image.tar`
  5. Run `docker-compose up` to launch the Companion and navigate to http://localhost:6001
 
@@ -37,15 +47,9 @@ The web UI will be available on the Toughbook at http://localhost:6001
 
 ## Authentication
 
-### Before the Event
-
-You will need:
- - TBA Trusted API Keys for your event, which [you can request here](https://www.thebluealliance.com/request/apiwrite)
- - If your event is using FMS Cloud Sync, your FTA will have received the notepad token along with the event PIN.
-
-### At the Event
-
 On the main page of the companion, you will need to enter:
  - your TBA Trusted API Key & Secret
  - the event code used in FMS and the notepad token. If you created the event DB on FMS, then you can use `FTANOAPISYNC` as the token.
+
+_note:_ If you are using "legacy" FMS Auth instead of the Notepad token, then put the username in the Event Code field, and your API key in the "Notepad Token" field.
 
