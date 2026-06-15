@@ -44,7 +44,7 @@ On the main page of the companion, you will need to enter:
 
 _note:_ If you are using "legacy" FMS Auth instead of the Notepad token, then put the username in the Event Code field, and your API key in the "Notepad Token" field.
 
-## Manual Setup
+## Manual Container Setup
 
 _If the automatic setup steps above don't work, or if you are planning to run the Companion on a non-windows platform, here are the steps_
 
