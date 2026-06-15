@@ -22,22 +22,13 @@ _Depending on your internet availability, choose the corresponding instructions 
 ### With Internet (Automatic)
 
  1. Download and extract the latest release source code from the [releases page](https://github.com/the-blue-alliance/fms-companion-dist/releases) (under the "Assets" drop down)
- 2. Navigate to the extracted directory in Windows Explorer and run "start-docker.bat"
+ 2. Navigate to the extracted directory in Windows Explorer and run `start-docker.bat`
 
-### With Internet (Manual)
+### Without Internet (Automatic)
 
- 1. Download and extract the latest release source code from the [releases page](https://github.com/the-blue-alliance/fms-companion-dist/releases) (under the "Assets" drop down)
- 2. Open the Docker Desktop application to initialize Docker
- 3. Open a Powershell terminal and navigate to that directory
- 4. Run `docker-compose up` to launch the Companion and navigate to http://localhost:6001
-
-### Without Internet
-
- 1. Copy the files you downloaded before the event from your USB drive onto the FTA Toughbook
- 2. Open the Docker Desktop application to initialize Docker
- 3. Open a Powershell terminal and navigate to the location where you copied the files
- 4. Run `docker load --input .\tba-offseason-companion-image.tar`
- 5. Run `docker-compose up` to launch the Companion and navigate to http://localhost:6001
+1. Copy the files you downloaded before the event from your USB drive onto the FTA Toughbook
+2. Ensure you have extracted the latest release source code from this repository
+3. Navigate to the extracted directory in Windows Explorer and run `offline-install.bat`. You will need to select the location of the downloaded container archive.
 
 ## Setup
 
@@ -53,3 +44,21 @@ On the main page of the companion, you will need to enter:
 
 _note:_ If you are using "legacy" FMS Auth instead of the Notepad token, then put the username in the Event Code field, and your API key in the "Notepad Token" field.
 
+## Manual Setup
+
+_If the automatic setup steps above don't work, or if you are planning to run the Companion on a non-windows platform, here are the steps_
+
+### With Internet (Manual)
+
+ 1. Download and extract the latest release source code from the [releases page](https://github.com/the-blue-alliance/fms-companion-dist/releases) (under the "Assets" drop down)
+ 2. Open the Docker Desktop application to initialize Docker (or ensure Docker is running on your system, however that works)
+ 3. Open a Powershell terminal and navigate to that directory
+ 4. Run `docker-compose up` to launch the Companion and navigate to http://localhost:6001
+
+### Without Internet (Manual)
+
+ 1. Copy the files you downloaded before the event from your USB drive onto the FTA Toughbook
+ 2. Open the Docker Desktop application to initialize Docker (or ensure Docker is running on your system, however that works)
+ 3. Open a Powershell terminal and navigate to the location where you copied the files
+ 4. Run `docker load --input .\tba-offseason-companion-image.tar`
+ 5. Run `docker-compose up` to launch the Companion and navigate to http://localhost:6001
