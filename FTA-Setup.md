@@ -1,11 +1,9 @@
-# FTA Setup
-
 ## Before The Event
 
 You will need to bring with you:
  - TBA Trusted API Keys for your event, which [you can request here](https://www.thebluealliance.com/request/apiwrite)
  - If your event is using FMS Cloud Sync, your FTA will have received the notepad token along with the event PIN. If you don't have a notepad token, reach out to FRC Support
- - If your event is using Nexus AutoQueue, you'll need a Nexus API key. These can be generated automatically from the companion (if internet is available), otherwise beforehand
+ - If your event is using Nexus AutoQueue, you'll need a Nexus API key. These can be generated automatically from the companion (if internet is available), otherwise follow [the instructions](https://github.com/the-blue-alliance/fms-companion-dist/wiki/Nexus-AutoQueue) before the event and bring the keys with you
  - If your event will not have Internet access, follow the "Offline Setup" steps below, and bring the files with you on a USB drive
 
 ### Before The Event: Offline Setup
